@@ -6,7 +6,9 @@ Traditional Chinese (Taiwan, zh-TW) translation for [Redmine](https://www.redmin
 
 ## 對應版本
 
-Traditional Chinese translation (to r25468)：翻譯內容同步至 Redmine 原始碼 r25468（7.0.3）。
+Traditional Chinese translation (to r25634)：翻譯內容同步至 Redmine 原始碼 r25634（7.0.4）。
+
+> r25623 起 Redmine 移除 jQuery UI 日期選擇器，改用瀏覽器原生日期輸入，`jquery.locale` 設定已一併刪除。用於 r25623 以前的 Redmine 也不受影響：舊版在沒有這個設定時會改用目前語系 `zh-TW`，日期選擇器仍以中文顯示。
 
 ## 特色
 
